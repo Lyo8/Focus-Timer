@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About — Focus Timer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('focusTimerTheme');
+          if (t) document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">Focus Timer</div>
+      <nav class="nav">
+        <a class="btn-link" href="index.html">Back to App</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="card" aria-label="About the developer">
+        <h1>Ahmed Ebrahim Awadh Hadhrami</h1>
+        
+        <div class="links">
+          <a class="link-pill" href="https://github.com/Lyo8/Focus-Timer" target="_blank" rel="noopener">GitHub</a>
+          <a class="link-pill" href="#" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="link-pill" href="#" target="_blank" rel="noopener">Telegram</a>
+        </div>
+        <a class="back" href="index.html">← Back to App</a>
+      </section>
+    </main>
+  </body>
+</html>

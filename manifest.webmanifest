@@ -1,0 +1,11 @@
+{
+  "name": "Focus Timer",
+  "short_name": "FocusTimer",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "description": "A minimalist Pomodoro timer that works offline.",
+  "icons": []
+}

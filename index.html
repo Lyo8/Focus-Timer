@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Focus Timer</title>
+    <meta name="description" content="A simple Pomodoro timer (25/5) to help you focus." />
+    <meta name="theme-color" content="#ffffff" />
+
+    <!-- Google Font (fallbacks ensure offline usability) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Prevent theme flash: set initial theme from localStorage -->
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('focusTimerTheme');
+          if (t) document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">Focus Timer</div>
+      <nav class="nav">
+        <a class="btn-link" href="about.html">About</a>
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">
+          <span class="icon-sun" aria-hidden="true">☀️</span>
+          <span class="icon-moon" aria-hidden="true">🌙</span>
+        </button>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="timer-card" aria-label="Focus Timer">
+        <div class="timer">
+          <svg class="progress-ring" width="220" height="220" viewBox="0 0 220 220" role="img" aria-label="Timer progress">
+            <circle class="ring-bg" cx="110" cy="110" r="100" />
+            <circle class="ring-progress" id="ringProgress" cx="110" cy="110" r="100" />
+          </svg>
+          <div class="time" id="timeDisplay" aria-live="polite">25:00</div>
+        </div>
+        <div class="controls" role="group" aria-label="Timer controls">
+          <button id="startBtn" class="btn primary">Start</button>
+          <button id="pauseBtn" class="btn">Pause</button>
+          <button id="resetBtn" class="btn">Reset</button>
+        </div>
+        <div class="meta">
+          <div id="sessionType" class="session-type">Work</div>
+          <div id="sessionCounter" class="session-counter" aria-live="polite">Completed: 0</div>
+        </div>
+      </section>
+    </main>
+
+    <noscript>
+      <div class="noscript">This app requires JavaScript to run.</div>
+    </noscript>
+
+    <script src="script.js"></script>
+  </body>
+</html>
